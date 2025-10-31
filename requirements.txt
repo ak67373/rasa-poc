@@ -1,0 +1,4 @@
+# Rasa 3.4.18 compatible with Python 3.10
+rasa==3.4.18
+rasa-sdk==3.4.1
+

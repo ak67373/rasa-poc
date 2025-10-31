@@ -1,0 +1,16 @@
+version: "3.1"
+rules:
+  - rule: Order Status Query
+    steps:
+      - intent: ask_order_status
+      - action: action_order_status
+
+  - rule: Escalate on Fallback
+    steps:
+      - intent: fallback
+      - action: action_escalate
+
+  - rule: Greet
+    steps:
+      - intent: greet
+      - action: utter_greet

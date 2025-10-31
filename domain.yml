@@ -1,0 +1,26 @@
+version: "3.1"
+
+intents:
+  - greet
+  - ask_order_status
+  - fallback
+
+entities:
+  - order_id
+
+slots:
+  order_id:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_text
+
+responses:
+  utter_greet:
+    - text: "Hi! How can I help you today?"
+  utter_fallback:
+    - text: "Sorry, I couldn’t handle that. Let me connect you to an agent."
+
+actions:
+  - action_order_status
+  - action_escalate

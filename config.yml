@@ -1,0 +1,10 @@
+language: en
+pipeline:
+  - name: WhitespaceTokenizer
+  - name: RegexFeaturizer
+  - name: CountVectorsFeaturizer
+  - name: LogisticRegressionClassifier
+  - name: FallbackClassifier
+    threshold: 0.2
+policies:
+  - name: RulePolicy

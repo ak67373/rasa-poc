@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "Rasa POC",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5005/status",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5005",
+          "path": ["status"]
+        }
+      }
+    },
+    {
+      "name": "Send Message - Hello",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sender\": \"u\",\n  \"message\": \"Hello\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5005/webhooks/rest/webhook",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5005",
+          "path": ["webhooks", "rest", "webhook"]
+        }
+      }
+    },
+    {
+      "name": "Send Message - Order Status",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"sender\": \"u\",\n  \"message\": \"check order status\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5005/webhooks/rest/webhook",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5005",
+          "path": ["webhooks", "rest", "webhook"]
+        }
+      }
+    }
+  ]
+}
+
